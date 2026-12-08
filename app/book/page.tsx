@@ -16,10 +16,20 @@ const BookPage = () => {
           Choose a clean cut or full bespoke grooming — every session is tailored with care by Tim Medina.
         </p>
 
-        <div className="max-w-2xl mx-auto w-full rounded-full bg-espresso px-6 py-3 shadow-[0_12px_28px_-18px_rgba(36,22,18,0.7)]">
-          <p className="text-cream/90 text-[11px] md:text-xs tracking-[0.12em] uppercase">
-            Please note: holiday cuts may include an additional fee
-          </p>
+        <div className="max-w-2xl mx-auto w-full space-y-3">
+          <div className="w-full rounded-2xl bg-espresso px-5 py-4 shadow-[0_12px_28px_-18px_rgba(36,22,18,0.7)] border border-clay-soft/30">
+            <p className="text-clay-soft text-[11px] md:text-xs tracking-[0.16em] uppercase font-medium mb-1.5">
+              Time Zone Notice
+            </p>
+            <p className="text-cream text-sm md:text-base font-light leading-relaxed">
+              All appointment times are listed in Central Time (Chicago, IL). Please verify your time zone before booking.
+            </p>
+          </div>
+          <div className="w-full rounded-full bg-espresso/90 px-6 py-3 shadow-[0_12px_28px_-18px_rgba(36,22,18,0.7)]">
+            <p className="text-cream/90 text-[11px] md:text-xs tracking-[0.12em] uppercase">
+              Please note: holiday cuts may include an additional fee
+            </p>
+          </div>
         </div>
 
         <div className='h-4' />
